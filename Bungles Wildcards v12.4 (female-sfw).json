@@ -2046,7 +2046,7 @@
     "__european christmas activities__",
     "__heroine activities__",
     "__soccer activities__",
-    "__uniform activity pairings__"
+    "__uniform activities__"
    ]
   },
   {
@@ -21725,26 +21725,7 @@
     "__chef activities__",
     "__teacher activities__",
     "__police activities__",
-    "__hospitality activities__",
-    "salute"
-   ]
-  },
-  {
-   "name": "uniform activity pairings",
-   "lines": [
-    "__chef activities__",
-    "__construction worker activities__",
-    "__farmer activities__",
-    "__firefighter activities__",
-    "__flight attendant activities__",
-    "__hospitality activities__",
-    "__mechanic activities__",
-    "__medical activities__",
-    "__military activities__",
-    "__police activities__",
-    "__postal worker activities__",
-    "__retail worker activities__",
-    "__teacher activities__"
+    "__hospitality activities__"
    ]
   },
   {
