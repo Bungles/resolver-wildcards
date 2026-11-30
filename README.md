@@ -14,5 +14,3 @@ Acts are only acts
 - The act lists (act baking, act flying over the city...) each carried an outfit (__cooking outfits__, __heroine outfits__, school uniforms, "soccer uniform"...). They're gone, so an act goes with whatever outfit the prompt or look gives (no more second outfit). Places and props stay.
 - "act studying" loses its school label with the school uniform (school places still carry it).
 - "act posing in a branded uniform" removed (it brought a uniform into the general activities hub); in the retail cosplay set, whose outfits are the branded uniforms, it is now "posing behind the counter".
-
-Counts: female 2163 lists (SFW 1767, NSFW add-on 402), male 1591; options 18245 -> 17853 (female), 9666 -> 9286 (male).
