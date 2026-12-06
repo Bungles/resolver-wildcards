@@ -4,15 +4,15 @@
   "sets": [
     {
       "name": "Female (SFW)",
-      "file": "Bungles Wildcards v12.7 (female-sfw).json",
-      "version": "12.7",
-      "count": 1779,
+      "file": "Bungles Wildcards v12.8 (female-sfw).json",
+      "version": "12.8",
+      "count": 1783,
       "description": "Women's outfits, looks, places, activities and poses."
     },
     {
       "name": "Male (SFW)",
-      "file": "Bungles Wildcards v12.7 (male-sfw).json",
-      "version": "12.7",
+      "file": "Bungles Wildcards v12.8 (male-sfw).json",
+      "version": "12.8",
       "count": 1592,
       "description": "Men's outfits, looks, places, activities and poses."
     }
