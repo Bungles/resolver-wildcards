@@ -2628,7 +2628,7 @@
    "lines": [
     "?!shot:: cowboy shot  ## shot",
     "depth of field",
-    "?!viewpoint:: from behind  ## face-hidden, viewpoint",
+    "?!viewpoint:: from behind  ## face-hidden, viewpoint, rear",
     "?!viewpoint:: from side  ## viewpoint",
     "?!night:: sunlight, window light  ## daylight",
     "?!shot:: upper body  ## shot"
@@ -9886,7 +9886,7 @@
   {
    "name": "hiker camera",
    "lines": [
-    "?!viewpoint:: from behind  ## face-hidden, viewpoint",
+    "?!viewpoint:: from behind  ## face-hidden, viewpoint, rear",
     "?!shot:: full body  ## shot",
     "landscape",
     "scenery",
@@ -13713,9 +13713,9 @@
     "?(!posture | stand):: cowboy shot, standing, looking to the side  ## gaze, posture, stance, stand",
     "?(!posture | stand):: cowboy shot, standing, sideways glance  ## gaze, posture, stance, stand",
     "?(!posture | stand):: cowboy shot, standing, profile, looking to the side  ## gaze, posture, stance, stand",
-    "cowboy shot, rear view, looking back  ## gaze, viewpoint",
-    "cowboy shot, rear view, looking away  ## gaze, viewpoint",
-    "cowboy shot, from behind, looking back  ## gaze, viewpoint",
+    "cowboy shot, rear view, looking back  ## gaze, viewpoint, rear",
+    "cowboy shot, rear view, looking away  ## gaze, viewpoint, rear",
+    "cowboy shot, from behind, looking back  ## gaze, viewpoint, rear",
     "cowboy shot, three-quarter view, looking back  ## gaze, viewpoint",
     "cowboy shot, leaning forward, looking at viewer  ## gaze",
     "cowboy shot, leaning back, looking at viewer  ## gaze",
@@ -13767,9 +13767,9 @@
     "?(!posture | stand):: full body, standing, looking to the side  ## gaze, posture, stance, stand",
     "?(!posture | stand):: full body, standing, sideways glance  ## gaze, posture, stance, stand",
     "?(!posture | stand):: full body, standing, profile, looking to the side  ## gaze, posture, stance, stand",
-    "full body, rear view, looking back  ## gaze, viewpoint",
-    "full body, rear view, looking away  ## gaze, viewpoint",
-    "full body, from behind, looking back  ## gaze, viewpoint",
+    "full body, rear view, looking back  ## gaze, viewpoint, rear",
+    "full body, rear view, looking away  ## gaze, viewpoint, rear",
+    "full body, from behind, looking back  ## gaze, viewpoint, rear",
     "full body, three-quarter view, looking back  ## gaze, viewpoint",
     "?(!posture | stand):: full body, walking, looking at viewer  ## gaze",
     "?(!posture | stand):: full body, running, looking at viewer  ## gaze",
@@ -13815,8 +13815,8 @@
     "headshot portrait, closed eyes",
     "headshot portrait, serious, looking at viewer  ## gaze",
     "headshot portrait, surprised, looking at viewer  ## gaze",
-    "headshot portrait, rear view, looking back  ## gaze, viewpoint",
-    "headshot portrait, from behind, looking back  ## gaze, viewpoint",
+    "headshot portrait, rear view, looking back  ## gaze, viewpoint, rear",
+    "headshot portrait, from behind, looking back  ## gaze, viewpoint, rear",
     "headshot portrait, three-quarter view, looking back  ## gaze, viewpoint"
    ]
   },
@@ -13850,8 +13850,8 @@
     "?(!posture | sit):: sitting, looking to the side  ## gaze, posture, sit, stance",
     "?(!posture | sit):: sitting, sideways glance  ## gaze, posture, sit, stance",
     "?(!posture | sit):: sitting, profile, looking to the side  ## gaze, posture, sit, stance",
-    "?(!posture | sit):: sitting, rear view, looking back  ## gaze, posture, sit, stance, viewpoint",
-    "?(!posture | sit):: sitting, from behind, looking back  ## gaze, posture, sit, stance, viewpoint",
+    "?(!posture | sit):: sitting, rear view, looking back  ## gaze, posture, sit, stance, viewpoint, rear",
+    "?(!posture | sit):: sitting, from behind, looking back  ## gaze, posture, sit, stance, viewpoint, rear",
     "?(!posture | sit):: sitting, three-quarter view, looking back  ## gaze, posture, sit, stance, viewpoint"
    ]
   },
@@ -14033,7 +14033,10 @@
     "from above, from below, dutch angle, bird's-eye view, worm's-eye view, high-angle view, low-angle view  ## angle",
     "close-up, cowboy shot, full body, portrait, upper body, lower body, wide shot  ## shot",
     "1girl, 2girls, 3girls, multiple girls, female, woman, women, girl, girls, female focus ## female",
-    "1boy, 2boys, 3boys, multiple boys, male, man, men, boy, boys, male focus ## male"
+    "1boy, 2boys, 3boys, multiple boys, male, man, men, boy, boys, male focus ## male",
+    "lying on stomach, on stomach ## prone",
+    "from behind, rear view, back view, view from behind ## rear",
+    "facing away ## facing-away"
    ]
   },
   {
@@ -17287,8 +17290,8 @@
     "?!viewpoint:: facing viewer  ## viewpoint",
     "?!viewpoint:: three-quarter view  ## viewpoint",
     "?!viewpoint:: from side, side view  ## viewpoint",
-    "0.5::?!viewpoint & !gaze:: from behind, rear view, facing away  ## viewpoint, covered face",
-    "0.5::?!viewpoint & !eyes-closed & !eyes-hidden & !covered face & !gaze:: from behind, rear view, looking back, looking at viewer  ## viewpoint, gaze",
+    "0.5::?!viewpoint & !gaze:: from behind, rear view, facing away  ## viewpoint, covered face, rear, facing-away",
+    "0.5::?!viewpoint & !eyes-closed & !eyes-hidden & !covered face & !gaze:: from behind, rear view, looking back, looking at viewer  ## viewpoint, gaze, rear",
     "2::{|}"
    ]
   },
