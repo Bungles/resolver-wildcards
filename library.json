@@ -4,17 +4,24 @@
   "sets": [
     {
       "name": "Female (SFW)",
-      "file": "Bungles Wildcards v12.8 (female-sfw).json",
-      "version": "12.8",
-      "count": 1783,
+      "file": "Bungles Wildcards v12.9 (female-sfw).json",
+      "version": "12.9",
+      "count": 1785,
       "description": "Women's outfits, looks, places, activities and poses."
     },
     {
       "name": "Male (SFW)",
-      "file": "Bungles Wildcards v12.8 (male-sfw).json",
-      "version": "12.8",
-      "count": 1592,
+      "file": "Bungles Wildcards v12.9 (male-sfw).json",
+      "version": "12.9",
+      "count": 1594,
       "description": "Men's outfits, looks, places, activities and poses."
+    },
+    {
+      "name": "Unisex (SFW)",
+      "file": "Bungles Wildcards v12.9 (unisex-sfw).json",
+      "version": "12.9",
+      "count": 2070,
+      "description": "Women's and men's in one: 1boy, man or boy in the prompt picks the men's options."
     }
   ]
 }
