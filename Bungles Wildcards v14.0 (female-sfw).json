@@ -319,7 +319,6 @@
   {
    "name": "act conducting a science demonstration",
    "lines": [
-    "#! school excludes nsfw",
     "conducting a science demonstration, school science laboratory, {__classroom teaching props__|}  ## school"
    ]
   },
@@ -1057,7 +1056,6 @@
   {
    "name": "act preparing lesson plans",
    "lines": [
-    "#! school excludes nsfw",
     "preparing lesson plans, school staff room, {__teacher props__|}  ## school"
    ]
   },
@@ -1103,7 +1101,6 @@
   {
    "name": "act reading aloud to a class",
    "lines": [
-    "#! school excludes nsfw",
     "reading aloud to a class, classroom, {__reading props__|}  ## school"
    ]
   },
@@ -1388,7 +1385,6 @@
   {
    "name": "act studying",
    "lines": [
-    "#! school excludes nsfw",
     "studying, __work and study scenes__, {__writing and study props__|}"
    ]
   },
@@ -1456,7 +1452,6 @@
   {
    "name": "act taking attendance",
    "lines": [
-    "#! school excludes nsfw",
     "taking attendance, classroom, {__classroom teaching props__|}  ## school"
    ]
   },
@@ -1482,7 +1477,6 @@
   {
    "name": "act tutoring a student",
    "lines": [
-    "#! school excludes nsfw",
     "tutoring a student, __teacher outfit scenes__, {__teacher props__|}  ## school"
    ]
   },
@@ -1710,7 +1704,6 @@
   {
    "name": "act writing on a blackboard",
    "lines": [
-    "#! school excludes nsfw",
     "writing on a blackboard, classroom, {__classroom teaching props__|}  ## school"
    ]
   },
@@ -1723,7 +1716,6 @@
   {
    "name": "activities",
    "lines": [
-    "#! school excludes nsfw",
     "__act attending a festival__",
     "__act baking__",
     "__act boating__",
@@ -2422,7 +2414,6 @@
   {
    "name": "anime everyday scenes",
    "lines": [
-    "#! school excludes nsfw",
     "## place",
     "apartment balcony overlooking the city  ## at, at-home, place, place-outdoor",
     "convenience store at night  ## at, at-market, place, place-indoor, time, night",
@@ -3201,7 +3192,6 @@
   {
    "name": "bags",
    "lines": [
-    "#! school excludes nsfw",
     "backpack, shoulder straps",
     "basket bag, woven bag",
     "belt bag, waist strap",
@@ -4013,7 +4003,6 @@
   {
    "name": "blouses and shirts",
    "lines": [
-    "#! school excludes nsfw",
     "blouse, puffy sleeves  ## top, shirt",
     "dress shirt, collared shirt  ## button-front, top, shirt",
     "halter neck blouse, sleeveless  ## top, shirt",
@@ -4863,7 +4852,6 @@
   {
    "name": "character activities",
    "lines": [
-    "#! school excludes nsfw",
     "__act defending a goal__, {?!busy:: __pose accents__||}",
     "__act diving to save a shot__, {?!busy:: __pose accents__||}",
     "__act shooting at goal__, {?!busy:: __pose accents__||}",
@@ -5349,7 +5337,6 @@
   {
    "name": "character cosplay - kagome higurashi",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed, school",
     "kagome higurashi \\(cosplay\\), green sailor uniform, white sailor collar, red necktie, green pleated skirt, white socks, brown loafers  ## school, skirt, neckwear, necktie"
    ]
@@ -5385,7 +5372,6 @@
   {
    "name": "character cosplay - kita ikuyo",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed, school",
     "kita ikuyo \\(cosplay\\), red school blazer, white shirt, red ribbon, black pleated skirt, black tights, brown loafers  ## button-front, legs-covered, school, skirt, top, shirt, pocket"
    ]
@@ -5456,7 +5442,6 @@
   {
    "name": "character cosplay - marin kitagawa",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed, school",
     "marin kitagawa \\(cosplay\\), black school blazer, white shirt, red ribbon, black pleated skirt, black knee socks, brown loafers  ## button-front, school, skirt, top, shirt, pocket"
    ]
@@ -5611,7 +5596,6 @@
   {
    "name": "character cosplay - ryuko matoi",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed, school",
     "ryuko matoi \\(cosplay\\), red and black sailor uniform, black detached sleeves, red skirt, black thighhighs, red boots, scissor blade  ## school, skirt"
    ]
@@ -5626,7 +5610,6 @@
   {
    "name": "character cosplay - sailor moon",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed, school",
     "sailor moon \\(cosplay\\), white sailor leotard, blue sailor collar, red bow, red choker, white gloves, blue pleated skirt, white thighhighs, red knee-high boots, tiara  ## leotard, one-piece, school, skirt"
    ]
@@ -5704,7 +5687,6 @@
   {
    "name": "character cosplay - taiga aisaka",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed, school",
     "taiga aisaka \\(cosplay\\), red school blazer, white shirt, black ribbon, black pleated skirt, black knee socks, brown loafers  ## button-front, school, skirt, top, shirt, pocket"
    ]
@@ -5775,7 +5757,6 @@
   {
    "name": "character cosplay outfits",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed",
     "__character cosplay - 2b__",
     "__character cosplay - a2__",
@@ -5905,7 +5886,6 @@
   {
    "name": "cheerleader outfit scenes",
    "lines": [
-    "#! school excludes nsfw",
     "football field at sunset  ## place, place-outdoor, at, at-sports, time",
     "indoor sports arena cheer performance  ## place, place-indoor, at, at-sports",
     "school gymnasium with team banners  ## place, place-indoor, school, at, at-school",
@@ -5950,7 +5930,6 @@
   {
    "name": "chef outfit scenes",
    "lines": [
-    "#! school excludes nsfw",
     "bakery kitchen  ## place, place-indoor, place-kitchen, at, at-kitchen",
     "commercial bakery  ## place, place-indoor, place-kitchen, at, at-cafe",
     "cooking school  ## place, place-indoor, school, at, at-kitchen",
@@ -6290,7 +6269,6 @@
   {
    "name": "classroom teaching props",
    "lines": [
-    "#! school excludes nsfw",
     "## school",
     "anatomical teaching model",
     "attendance register",
@@ -6414,7 +6392,6 @@
   {
    "name": "clothing details",
    "lines": [
-    "#! school excludes nsfw",
     "asymmetrical hem, uneven hem",
     "batwing sleeves, loose sleeves",
     "bell sleeves, flared sleeves",
@@ -7037,7 +7014,6 @@
   {
    "name": "coordinated swimwear outfits",
    "lines": [
-    "#! school excludes nsfw",
     "?!cold:: black one-piece swimsuit, white sarong, black sandals, black sun hat  ## beach, one-piece, hat, swimsuit",
     "?!cold:: blue bikini, white beach cover-up, white sandals, blue sun hat  ## beach, one-piece, hat",
     "?!cold:: blue floral one-piece swimsuit, white shorts, white flip-flops  ## beach, one-piece, shorts, crotch-covered, pocket, swimsuit",
@@ -7194,7 +7170,6 @@
   {
    "name": "cosplay outfit - magical girl blue",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed",
     "magical girl outfit, blue sailor-style dress, white gloves, white thighhighs, blue boots, magical wand  ## dress, school",
     "magical girl, light blue dress, frills, white gloves, white boots, brooch, magical wand  ## dress"
@@ -7203,7 +7178,6 @@
   {
    "name": "cosplay outfit - magical girl pink",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed",
     "magical girl, pink sailor-style dress, white gloves, white thighhighs, pink boots, magical wand  ## dress, school",
     "magical girl, pink dress, frills, heart brooch, white gloves, pink boots, magical wand  ## dress"
@@ -7293,7 +7267,6 @@
   {
    "name": "cosplay outfit - schoolgirl",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed, school",
     "school uniform, white sailor blouse, navy blue pleated skirt, red neckerchief, white knee socks, brown loafers  ## school, skirt, top, shirt, neckwear, necktie",
     "school uniform, serafuku, blue sailor collar, red neckerchief, blue pleated skirt, white socks, loafers  ## school, skirt, top, neckwear, necktie",
@@ -7380,7 +7353,6 @@
   {
    "name": "cosplay outfits",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed",
     "__cosplay outfit - angel__",
     "__cosplay outfit - bunny girl__",
@@ -7545,7 +7517,6 @@
   {
    "name": "costume and uniform headwear",
    "lines": [
-    "#! school excludes nsfw",
     "__color__ bonnet  ## hat",
     "cat ears",
     "__color__ hood",
@@ -10417,7 +10388,6 @@
   {
    "name": "fantasy magical indoors",
    "lines": [
-    "#! school excludes nsfw",
     "cave, crystal, stalactite, glowing crystals, underground  ## place, place-indoor",
     "crystal room, crystal, crystal pillars, glowing, magic circle  ## place, place-indoor, at, at-fantasy",
     "ornate interior, magic circle, glowing runes, floating objects, magical effects  ## place, place-indoor, at, at-formal",
@@ -11369,7 +11339,6 @@
   {
    "name": "formal and uniform jackets",
    "lines": [
-    "#! school excludes nsfw",
     "__color__ blazer  ## pocket",
     "__color__ military jacket  ## pocket",
     "__color__ sailor jacket  ## school, pocket",
@@ -11544,7 +11513,6 @@
   {
    "name": "full outfit",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed",
     "__american football__",
     "__ao dai__",
@@ -11903,7 +11871,6 @@
   {
    "name": "general uniform scenes",
    "lines": [
-    "#! school excludes nsfw",
     "cafe  ## place, place-indoor, at, at-cafe",
     "changing room  ## place, place-indoor, at, at-bath, off-field",
     "factory  ## place, place-indoor, at, at-work",
@@ -12766,7 +12733,6 @@
   {
    "name": "hats",
    "lines": [
-    "#! school excludes nsfw",
     "__casual hats and caps__  ## hat",
     "__brimmed hats__",
     "__formal and ceremonial headwear__",
@@ -13206,7 +13172,6 @@
   {
    "name": "hobby and creative scenes",
    "lines": [
-    "#! school excludes nsfw",
     "## place",
     "art school studio  ## school, at, at-music, place, place-indoor",
     "ceramics studio  ## at, at-music, place, place-indoor",
@@ -13584,7 +13549,6 @@
   {
    "name": "idol outfits",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed",
     "?!cold:: {3::${idol crop top boots=!turquoise}${idol skirt thighhighs=!white}|2::${idol crop top boots=!pink}${idol skirt thighhighs=!white}|2::${idol crop top boots=!orange}${idol skirt thighhighs=!white}|2::${idol crop top boots=!light blue}${idol skirt thighhighs=!white}|2::${idol crop top boots=!burgundy}${idol skirt thighhighs=!white}|2::${idol crop top boots=!yellow}${idol skirt thighhighs=!white}|2::${idol crop top boots=!light orange}${idol skirt thighhighs=!white}|2::${idol crop top boots=!turquoise}${idol skirt thighhighs=!beige}|${idol crop top boots=!pink}${idol skirt thighhighs=!beige}|${idol crop top boots=!orange}${idol skirt thighhighs=!light grey}|${idol crop top boots=!light blue}${idol skirt thighhighs=!light grey}|${idol crop top boots=!burgundy}${idol skirt thighhighs=!beige}|${idol crop top boots=!yellow}${idol skirt thighhighs=!beige}|${idol crop top boots=!light orange}${idol skirt thighhighs=!beige}|2::${idol crop top boots=!turquoise}${idol skirt thighhighs=!light grey}|${idol crop top boots=!pink}${idol skirt thighhighs=!light grey}}idol outfit, ${idol crop top boots} sleeveless crop top, layered {6::${idol skirt thighhighs}|${idol skirt thighhighs} __dress and skirt pattern__} skirt, detached sleeves, ${idol skirt thighhighs} thighhighs, ${idol crop top boots} boots, star accessories  ## skirt, top",
     "${idol dress stockings=!{3::white|2::beige|light pink|light grey}}idol outfit, ${idol dress stockings} and gold performance dress, asymmetric skirt, gold armlets, ${idol dress stockings} stockings, gold heels, jeweled hair ornament  ## dress, skirt",
@@ -14227,7 +14191,6 @@
   {
    "name": "librarian scenes",
    "lines": [
-    "#! school excludes nsfw",
     "library archive room  ## place, place-indoor, at, at-library",
     "library book stacks  ## place, place-indoor, at, at-library",
     "library checkout counter  ## place, place-indoor, at, at-library",
@@ -14630,7 +14593,6 @@
   {
    "name": "magical girl outfits",
    "lines": [
-    "#! magical excludes nsfw",
     "## dressed",
     "## magical",
     "${magical girl dress=!{3::white|2::beige|light pink|light blue}}magical girl, ${magical girl dress} and gold dress, star motif, ribbon, thighhighs, boots  ## dress",
@@ -15341,7 +15303,6 @@
   {
    "name": "midi skirts",
    "lines": [
-    "#! school excludes nsfw",
     "a-line skirt, high waisted  ## skirt, crotch-covered",
     "asymmetrical skirt, uneven hem  ## skirt, crotch-covered",
     "high waisted skirt, belt  ## skirt, crotch-covered",
@@ -16304,7 +16265,6 @@
   {
    "name": "one-piece and skirted swimwear",
    "lines": [
-    "#! school excludes nsfw",
     "?!cold:: cutout swimsuit, midriff  ## one-piece, swimsuit",
     "?!cold:: high cut swimsuit, high leg  ## one-piece, swimsuit",
     "?!cold:: low cut swimsuit, cleavage  ## one-piece, swimsuit",
@@ -16387,7 +16347,6 @@
   {
    "name": "other indoor locations",
    "lines": [
-    "#! school excludes nsfw",
     "art studio  ## place, place-indoor, at, at-art",
     "automotive workshop  ## place, place-indoor, at, at-work",
     "ballroom  ## place, place-indoor, at, at-formal",
@@ -16430,7 +16389,6 @@
   {
    "name": "other outdoors",
    "lines": [
-    "#! school excludes nsfw",
     "amusement park  ## place, place-outdoor, at, at-festival",
     "athletic track  ## place, place-outdoor, at, at-sports",
     "building site scaffolding  ## place, place-outdoor, at, at-work",
@@ -16609,7 +16567,6 @@
   {
    "name": "outfit scene pairings",
    "lines": [
-    "#! school excludes nsfw",
     "__american football outfits__, American football field  ## at, at-sports, place, place-outdoor",
     "__ao dai outfit scene pairings__",
     "__artist outfit scene pairings__",
@@ -18373,7 +18330,6 @@
   {
    "name": "public indoor locations",
    "lines": [
-    "#! school excludes nsfw",
     "aquarium  ## place, place-indoor, at, at-museum",
     "art gallery  ## place, place-indoor, at, at-museum",
     "ballroom  ## place, place-indoor, at, at-formal",
@@ -18635,7 +18591,6 @@
   {
    "name": "reading scenes",
    "lines": [
-    "#! school excludes nsfw",
     "## place",
     "bedroom  ## at, at-bedroom, place, place-indoor",
     "bookstore  ## at, at-library, place, place-indoor",
@@ -19074,7 +19029,6 @@
   {
    "name": "risque outfits",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed",
     "{3::${risque dress heels=!red}${risque thighhighs=!black}|2::${risque dress heels=!emerald green}${risque thighhighs=!black}|2::${risque dress heels=!light orange}${risque thighhighs=!black}|2::${risque dress heels=!orange}${risque thighhighs=!black}|2::${risque dress heels=!pink}${risque thighhighs=!black}|2::${risque dress heels=!sky blue}${risque thighhighs=!black}|2::${risque dress heels=!lavender}${risque thighhighs=!black}|2::${risque dress heels=!red}${risque thighhighs=!dark grey}|${risque dress heels=!emerald green}${risque thighhighs=!navy blue}|${risque dress heels=!light orange}${risque thighhighs=!burgundy}|${risque dress heels=!orange}${risque thighhighs=!dark grey}|${risque dress heels=!pink}${risque thighhighs=!burgundy}|${risque dress heels=!sky blue}${risque thighhighs=!dark grey}|${risque dress heels=!lavender}${risque thighhighs=!dark grey}|2::${risque dress heels=!red}${risque thighhighs=!burgundy}|${risque dress heels=!emerald green}${risque thighhighs=!dark grey}}${risque dress heels} cutout dress, ${risque thighhighs} thighhighs, ${risque dress heels} high heels  ## dress",
     "?!cold:: {3::${risque top thighhighs boots=!black}${risque miniskirt=!red}|2::${risque top thighhighs boots=!dark grey}${risque miniskirt=!red}|2::${risque top thighhighs boots=!dark brown}${risque miniskirt=!red}|2::${risque top thighhighs boots=!navy blue}${risque miniskirt=!red}|${risque top thighhighs boots=!dark green}${risque miniskirt=!burgundy}|2::${risque top thighhighs boots=!black}${risque miniskirt=!pink}|${risque top thighhighs boots=!dark grey}${risque miniskirt=!green}|${risque top thighhighs boots=!dark brown}${risque miniskirt=!green}|${risque top thighhighs boots=!navy blue}${risque miniskirt=!yellow}|${risque top thighhighs boots=!dark green}${risque miniskirt=!yellow}|2::${risque top thighhighs boots=!black}${risque miniskirt=!yellow}|${risque top thighhighs boots=!dark grey}${risque miniskirt=!light blue}|${risque top thighhighs boots=!dark brown}${risque miniskirt=!yellow}|${risque top thighhighs boots=!navy blue}${risque miniskirt=!light blue}|${risque top thighhighs boots=!dark green}${risque miniskirt=!green}|2::${risque top thighhighs boots=!black}${risque miniskirt=!light blue}}${risque top thighhighs boots} corset top, ${risque miniskirt} miniskirt, ${risque top thighhighs boots} thighhighs, ${risque top thighhighs boots} platform boots, cleavage, midriff, navel  ## top",
@@ -19677,7 +19631,6 @@
   {
    "name": "school uniform",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed, school",
     "__solo__, __school uniforms__, __school uniform scenes__, __setting activities__, {?!busy:: __pose accents__||}, __expressions__, {?!holding:: __classroom teaching props__|}  ## look"
    ]
@@ -19685,7 +19638,6 @@
   {
    "name": "school uniform scenes",
    "lines": [
-    "#! school excludes nsfw",
     "## school",
     "classroom  ## place, place-indoor, at, at-school",
     "school grounds  ## place, place-outdoor, at, at-school",
@@ -19697,7 +19649,6 @@
   {
    "name": "school uniforms",
    "lines": [
-    "#! school excludes nsfw",
     "## school",
     "black cardigan, black loafers, black knee socks, blue plaid skirt, collared shirt, school uniform, white shirt  ## button-front, skirt, top, shirt, pocket",
     "black cardigan, black loafers, black knee socks, grey pleated skirt, collared shirt, red ribbon tie, school uniform, white shirt  ## button-front, skirt, top, shirt, neckwear, pocket, necktie",
@@ -19807,7 +19758,6 @@
   {
    "name": "scientist outfit scenes",
    "lines": [
-    "#! school excludes nsfw",
     "chemistry laboratory  ## place, place-indoor, at, at-work",
     "clean room  ## place, place-indoor, at, at-scifi",
     "greenhouse lab  ## place, place-indoor, at, at-work",
@@ -22205,7 +22155,6 @@
   {
    "name": "swimwear",
    "lines": [
-    "#! school excludes nsfw",
     "18::__coordinated swimwear outfits__",
     "11::?!cold:: __bikini and two-piece swimwear__",
     "10::__one-piece and skirted swimwear__",
@@ -22293,7 +22242,6 @@
   {
    "name": "teacher activities",
    "lines": [
-    "#! school excludes nsfw",
     "conducting a science demonstration",
     "grading papers",
     "preparing lesson plans",
@@ -22315,7 +22263,6 @@
   {
    "name": "teacher outfit scenes",
    "lines": [
-    "#! school excludes nsfw",
     "## school",
     "classroom, teacher's desk  ## place, place-indoor, at, at-school",
     "front of classroom, chalkboard  ## place, place-indoor, at, at-school",
@@ -22352,7 +22299,6 @@
   {
    "name": "teacher props",
    "lines": [
-    "#! school excludes nsfw",
     "__classroom teaching props__  ## school",
     "__reading props__",
     "__work and office props__",
@@ -22454,7 +22400,6 @@
   {
    "name": "themed outfit scene",
    "lines": [
-    "#! school excludes nsfw",
     "__american football__",
     "__ao dai__",
     "__archery__",
@@ -23033,7 +22978,6 @@
   {
    "name": "uniform activities",
    "lines": [
-    "#! school excludes nsfw",
     "__medical activities__",
     "__retail worker activities__",
     "__military activities__",
@@ -23052,7 +22996,6 @@
   {
    "name": "uniform outfit scene pairings",
    "lines": [
-    "#! school excludes nsfw",
     "__business uniforms__, __business uniform scenes__",
     "__cheerleader outfits__, __cheerleader outfit scenes__",
     "__chef outfits__, __chef outfit scenes__",
@@ -23081,7 +23024,6 @@
   {
    "name": "uniform outfit scenes",
    "lines": [
-    "#! school excludes nsfw",
     "## place",
     "__business uniform scenes__",
     "__general uniform scenes__",
@@ -23114,7 +23056,6 @@
   {
    "name": "uniforms",
    "lines": [
-    "#! school excludes nsfw",
     "## dressed",
     "__business uniforms__",
     "__cheerleader outfits__",
@@ -23640,7 +23581,6 @@
   {
    "name": "work and study scenes",
    "lines": [
-    "#! school excludes nsfw",
     "## place",
     "classroom  ## school, at, at-school, place, place-indoor",
     "home office  ## at, at-office, place, place-indoor",

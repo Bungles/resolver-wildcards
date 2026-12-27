@@ -325,7 +325,6 @@
   {
    "name": "act conducting a science demonstration",
    "lines": [
-    "#! school excludes nsfw",
     "conducting a science demonstration, school science laboratory, {__classroom teaching props__|}  ## school"
    ]
   },
@@ -1057,7 +1056,6 @@
   {
    "name": "act preparing lesson plans",
    "lines": [
-    "#! school excludes nsfw",
     "preparing lesson plans, school staff room, {__teacher props__|}  ## school"
    ]
   },
@@ -1097,7 +1095,6 @@
   {
    "name": "act reading aloud to a class",
    "lines": [
-    "#! school excludes nsfw",
     "reading aloud to a class, classroom, {__reading props__|}  ## school"
    ]
   },
@@ -1382,7 +1379,6 @@
   {
    "name": "act studying",
    "lines": [
-    "#! school excludes nsfw",
     "studying, __work and study scenes__, {__writing and study props__|}"
    ]
   },
@@ -1450,7 +1446,6 @@
   {
    "name": "act taking attendance",
    "lines": [
-    "#! school excludes nsfw",
     "taking attendance, classroom, {__classroom teaching props__|}  ## school"
    ]
   },
@@ -1476,7 +1471,6 @@
   {
    "name": "act tutoring a student",
    "lines": [
-    "#! school excludes nsfw",
     "tutoring a student, __teacher outfit scenes__, {__teacher props__|}  ## school"
    ]
   },
@@ -1704,7 +1698,6 @@
   {
    "name": "act writing on a blackboard",
    "lines": [
-    "#! school excludes nsfw",
     "writing on a blackboard, classroom, {__classroom teaching props__|}  ## school"
    ]
   },
@@ -1717,7 +1710,6 @@
   {
    "name": "activities",
    "lines": [
-    "#! school excludes nsfw",
     "__act attending a festival__",
     "__act baking__",
     "__act boating__",
@@ -2198,7 +2190,6 @@
    "name": "anime everyday scenes",
    "lines": [
     "## place",
-    "#! school excludes nsfw",
     "apartment balcony overlooking the city  ## at, at-home, place, place-outdoor",
     "convenience store at night  ## at, at-market, place, place-indoor, time, night",
     "empty classroom in the afternoon  ## school, at, at-school, place, place-indoor, time",
@@ -2913,7 +2904,6 @@
   {
    "name": "bags",
    "lines": [
-    "#! school excludes nsfw",
     "backpack, shoulder straps",
     "basket bag, woven bag",
     "belt bag, waist strap",
@@ -3586,7 +3576,6 @@
   {
    "name": "blouses and shirts",
    "lines": [
-    "#! school excludes nsfw",
     "dress shirt, long sleeves",
     "denim shirt, button up",
     "dress shirt, collared shirt",
@@ -4172,7 +4161,6 @@
   {
    "name": "character activities",
    "lines": [
-    "#! school excludes nsfw",
     "__act defending a goal__, {?!busy:: __pose accents__||}",
     "__act diving to save a shot__, {?!busy:: __pose accents__||}",
     "__act shooting at goal__, {?!busy:: __pose accents__||}",
@@ -4441,7 +4429,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "agatsuma zenitsu \\(cosplay\\), demon slayer uniform, yellow triangle haori, blonde hair, katana  ## school"
    ]
   },
@@ -4471,7 +4458,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "allen walker \\(cosplay\\), black coat, exorcist uniform, white hair, scar  ## school, pocket"
    ]
   },
@@ -4480,7 +4466,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "amamiya ren \\(cosplay\\), black long coat, grey vest, red gloves, white domino mask, black boots  ## school, pocket"
    ]
   },
@@ -4496,7 +4481,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "armin arlert \\(cosplay\\), survey corps uniform, brown jacket, green cape, blonde hair  ## school, pocket"
    ]
   },
@@ -4512,7 +4496,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "bakugou katsuki \\(cosplay\\), black hero suit, orange x mark, grenade gauntlets, mask, knee pads  ## school, pocket"
    ]
   },
@@ -4521,7 +4504,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "bokuto koutarou \\(cosplay\\), red volleyball uniform, number 4, grey hair with black streaks  ## school"
    ]
   },
@@ -4586,7 +4568,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "edward elric \\(cosplay\\), red coat, hood, black jacket, black pants, white gloves, automail, braided ponytail  ## school, pocket"
    ]
   },
@@ -4602,7 +4583,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "emiya shirou \\(cosplay\\), blue and white raglan shirt, jeans  ## school, pocket"
    ]
   },
@@ -4611,7 +4591,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "eren yeager \\(cosplay\\), survey corps uniform, brown jacket, green cape, three-dimensional maneuver gear  ## school, pocket"
    ]
   },
@@ -4634,7 +4613,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "fushiguro megumi \\(cosplay\\), black jujutsu uniform, standing collar, spiked black hair  ## school"
    ]
   },
@@ -4643,7 +4621,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "?!cold:: gaara \\(naruto\\) \\(cosplay\\), red coat, sash, gourd, kanji tattoo, sandals  ## school, pocket"
    ]
   },
@@ -4680,7 +4657,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "giorno giovanna \\(cosplay\\), pink suit, heart cutout, ladybug brooch, braided hair  ## school, pocket"
    ]
   },
@@ -4703,7 +4679,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "hashibira inosuke \\(cosplay\\), boar mask, bare chest, demon slayer uniform pants, two katana  ## school, pocket"
    ]
   },
@@ -4726,7 +4701,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "higashikata josuke \\(cosplay\\), gakuran, pompadour, heart pins, peace sign pin, gold chain  ## school"
    ]
   },
@@ -4749,7 +4723,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "hinata shouyou \\(cosplay\\), black volleyball uniform, number 10, knee pads  ## school"
    ]
   },
@@ -4765,7 +4738,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "ikari shinji \\(cosplay\\), plugsuit, white and blue plugsuit, interface headset  ## school"
    ]
   },
@@ -4774,7 +4746,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "inuyasha \\(character\\) \\(cosplay\\), red fire-rat robe, white hair, dog ears, prayer beads, tessaiga  ## school"
    ]
   },
@@ -4783,7 +4754,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "?!cold:: isagi yoichi \\(cosplay\\), blue lock uniform, black bodysuit, number 11, bib  ## school"
    ]
   },
@@ -4792,7 +4762,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "itadori yuuji \\(cosplay\\), black jujutsu uniform, red hood, standing collar  ## school"
    ]
   },
@@ -4808,7 +4777,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "?!cold:: kaedehara kazuha \\(cosplay\\), red and white kimono, sleeveless, katana, ponytail  ## school"
    ]
   },
@@ -4824,7 +4792,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "kageyama shigeo \\(cosplay\\), gakuran, bowl cut, black school uniform  ## school"
    ]
   },
@@ -4833,7 +4800,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "kageyama tobio \\(cosplay\\), black volleyball uniform, number 9, knee pads  ## school"
    ]
   },
@@ -4842,7 +4808,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "kamado tanjirou \\(cosplay\\), demon slayer uniform, green and black checkered haori, hanafuda earrings, katana  ## school"
    ]
   },
@@ -4865,7 +4830,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "kirito \\(cosplay\\), black long coat, black shirt, black pants, black boots, two swords  ## school, pocket"
    ]
   },
@@ -4881,7 +4845,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "kozume kenma \\(cosplay\\), red volleyball uniform, red jacket, gradient hair, handheld game console  ## school, pocket"
    ]
   },
@@ -4904,7 +4867,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "kujo jotaro \\(cosplay\\), gakuran, long coat, gold chain, school cap, black pants  ## school, hat, pocket"
    ]
   },
@@ -4913,7 +4875,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "kurapika \\(cosplay\\), blue tabard, white robe, chain, earrings  ## school"
    ]
   },
@@ -4922,7 +4883,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "kuroko tetsuya \\(cosplay\\), white basketball uniform, number 11, wristband  ## school"
    ]
   },
@@ -4931,7 +4891,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "kurosaki ichigo \\(cosplay\\), black shihakusho, zangetsu \\(bleach\\), orange hair  ## school"
    ]
   },
@@ -4947,7 +4906,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "lelouch vi britannia \\(cosplay\\), zero (code geass), black cape, purple suit, black helmet  ## school, hat, pocket"
    ]
   },
@@ -4970,7 +4928,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "link \\(cosplay\\), green tunic, pointed cap, brown belt, white pants, brown boots, sword, shield  ## school, hat, pocket"
    ]
   },
@@ -4993,7 +4950,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "midoriya izuku \\(cosplay\\), green hero suit, black mouthguard, red shoes, iron soles, gloves  ## school, pocket"
    ]
   },
@@ -5002,7 +4958,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "?!cold:: monkey d. luffy \\(cosplay\\), straw hat, red open vest, blue shorts, yellow sash, sandals, scar under eye  ## school, hat, pocket"
    ]
   },
@@ -5011,7 +4966,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "nagisa kaworu \\(cosplay\\), plugsuit, grey plugsuit, red eyes, white hair  ## school"
    ]
   },
@@ -5034,7 +4988,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "narukami yuu \\(cosplay\\), gakuran, open jacket, white shirt, black pants, glasses  ## school, glasses, pocket"
    ]
   },
@@ -5050,7 +5003,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "oikawa tooru \\(haikyuu!!\\) \\(cosplay\\), white and teal volleyball uniform, number 1, knee pads  ## school"
    ]
   },
@@ -5066,7 +5018,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "okumura rin \\(cosplay\\), school uniform, red necktie, demon tail, katana  ## school, neckwear, necktie"
    ]
   },
@@ -5096,7 +5047,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "rimuru tempest \\(cosplay\\), black coat, blue hair, golden eyes, katana  ## school, pocket"
    ]
   },
@@ -5147,7 +5097,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "sano manjirou \\(cosplay\\), tokyo manji gang uniform, long coat, kanji embroidery  ## school, pocket"
    ]
   },
@@ -5205,7 +5154,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "todoroki shoto \\(cosplay\\), dark blue hero suit, utility belt, half white half red hair, scar  ## school, pocket"
    ]
   },
@@ -5214,7 +5162,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "tokitou muichirou \\(cosplay\\), demon slayer uniform, long hair, gradient hair, katana  ## school"
    ]
   },
@@ -5251,7 +5198,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "?!cold:: uchiha sasuke \\(cosplay\\), grey shirt, open collar, rope belt, purple waist bow, blue pants, katana, ninja sandals  ## school, pocket"
    ]
   },
@@ -5267,7 +5213,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "?!cold:: uzumaki naruto \\(cosplay\\), orange and black jacket, orange pants, forehead protector, ninja sandals  ## school, pocket"
    ]
   },
@@ -5290,7 +5235,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "venti \\(genshin impact\\) \\(cosplay\\), green cape, beret, braid, lyre  ## school, hat"
    ]
   },
@@ -5313,7 +5257,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "yagami light \\(cosplay\\), brown suit, white dress shirt, red necktie, death note  ## school, neckwear, pocket, necktie"
    ]
   },
@@ -5322,7 +5265,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "yuuki makoto \\(persona 3\\) \\(cosplay\\), black jacket, school uniform, red armband, headphones  ## school, pocket"
    ]
   },
@@ -5344,7 +5286,6 @@
    "name": "character cosplay outfits",
    "lines": [
     "## dressed",
-    "#! school excludes nsfw",
     "__character cosplay - agatsuma zenitsu__  ## school",
     "__character cosplay - aizawa shota__",
     "__character cosplay - aizen sousuke__",
@@ -5503,7 +5444,6 @@
   {
    "name": "cheerleader outfit scenes",
    "lines": [
-    "#! school excludes nsfw",
     "football field at sunset  ## place, place-outdoor, at, at-sports, time",
     "indoor sports arena cheer performance  ## place, place-indoor, at, at-sports",
     "school gymnasium with team banners  ## school, place, place-indoor, at, at-school",
@@ -5549,7 +5489,6 @@
   {
    "name": "chef outfit scenes",
    "lines": [
-    "#! school excludes nsfw",
     "bakery kitchen  ## place, place-indoor, place-kitchen, at, at-kitchen",
     "commercial bakery  ## place, place-indoor, place-kitchen, at, at-cafe",
     "cooking school  ## school, place, place-indoor, at, at-kitchen",
@@ -5848,7 +5787,6 @@
    "name": "classroom teaching props",
    "lines": [
     "## school",
-    "#! school excludes nsfw",
     "anatomical teaching model",
     "attendance register",
     "chalkboard",
@@ -5928,7 +5866,6 @@
   {
    "name": "clothing details",
    "lines": [
-    "#! school excludes nsfw",
     "asymmetrical hem, uneven hem",
     "batwing sleeves, loose sleeves",
     "bell sleeves, flared sleeves",
@@ -6485,7 +6422,6 @@
    "lines": [
     "## dressed",
     "## school",
-    "#! school excludes nsfw",
     "school uniform cosplay outfit, gakuran, school cap, white shirt, black pants  ## school, hat, pocket"
    ]
   },
@@ -6545,7 +6481,6 @@
    "name": "cosplay outfits",
    "lines": [
     "## dressed",
-    "#! school excludes nsfw",
     "__cosplay outfit - angel__",
     "__cosplay outfit - butler__",
     "__cosplay outfit - catboy__",
@@ -6581,7 +6516,6 @@
   {
    "name": "costume and uniform headwear",
    "lines": [
-    "#! school excludes nsfw",
     "cat ears, animal ears",
     "crown, royal headwear",
     "hood, hood up  ## hat",
@@ -8923,7 +8857,6 @@
   {
    "name": "full outfit",
    "lines": [
-    "#! school excludes nsfw",
     "__american football__",
     "__ao dai__",
     "__artist__",
@@ -9739,7 +9672,6 @@
   {
    "name": "hats",
    "lines": [
-    "#! school excludes nsfw",
     "__brimmed hats__",
     "__casual hats and caps__  ## hat",
     "__costume and uniform headwear__  ## school",
@@ -10153,7 +10085,6 @@
    "name": "hobby and creative scenes",
    "lines": [
     "## place",
-    "#! school excludes nsfw",
     "art school studio  ## school, at, at-music, place, place-indoor",
     "ceramics studio  ## at, at-music, place, place-indoor",
     "craft workshop  ## at, at-work, place, place-indoor",
@@ -10508,7 +10439,6 @@
    "name": "idol outfits",
    "lines": [
     "## dressed",
-    "#! school excludes nsfw",
     "${idol suit pants shoes=!{3::white|2::beige|light grey|light blue}}idol outfit, ${idol suit pants shoes} suit, silver embroidery, {8::${idol suit pants shoes}|${idol suit pants shoes} __bottoms pattern__} pants, ${idol suit pants shoes} shoes, handheld microphone  ## pocket",
     "${idol shirt pants shoes=!{3::white|light pink|light blue|light grey|beige}}idol outfit, pastel blue jacket, {6::${idol shirt pants shoes}|${idol shirt pants shoes} __top pattern__} shirt, ribbon tie, ${idol shirt pants shoes} pants, ${idol shirt pants shoes} shoes  ## neckwear, pocket, necktie",
     "?!cold:: {3::${idol jacket pants boots=!black}${idol tank top=!white}|2::${idol jacket pants boots=!dark brown}${idol tank top=!white}|2::${idol jacket pants boots=!burgundy}${idol tank top=!white}|2::${idol jacket pants boots=!navy blue}${idol tank top=!white}|2::${idol jacket pants boots=!dark grey}${idol tank top=!white}|2::${idol jacket pants boots=!black}${idol tank top=!light blue}|${idol jacket pants boots=!dark brown}${idol tank top=!beige}|${idol jacket pants boots=!burgundy}${idol tank top=!beige}|${idol jacket pants boots=!navy blue}${idol tank top=!light blue}|${idol jacket pants boots=!dark grey}${idol tank top=!beige}|2::${idol jacket pants boots=!black}${idol tank top=!beige}|${idol jacket pants boots=!dark brown}${idol tank top=!beige}|${idol jacket pants boots=!burgundy}${idol tank top=!beige}|${idol jacket pants boots=!navy blue}${idol tank top=!beige}|${idol jacket pants boots=!dark grey}${idol tank top=!light blue}|2::${idol jacket pants boots=!black}${idol tank top=!light pink}}idol outfit, ${idol jacket pants boots} leather jacket, ${idol tank top} tank top, {8::${idol jacket pants boots}|${idol jacket pants boots} __bottoms pattern__} pants, ${idol jacket pants boots} boots, silver accessories  ## pocket",
@@ -11223,7 +11153,6 @@
   {
    "name": "librarian scenes",
    "lines": [
-    "#! school excludes nsfw",
     "library archive room  ## place, place-indoor, at, at-library",
     "library book stacks  ## place, place-indoor, at, at-library",
     "library checkout counter  ## place, place-indoor, at, at-library",
@@ -11518,7 +11447,6 @@
    "lines": [
     "## dressed",
     "## magical",
-    "#! magical excludes nsfw",
     "${magical boy jacket=!{3::white|light pink|2::beige|light blue}}magical boy, ${magical boy jacket} military jacket, gold trim, cape, gloves, boots, magical staff  ## pocket",
     "${magical boy coat=!{3::white|2::beige|light pink|light grey}}magical boy, ${magical boy coat} coat, star emblem, gloves, boots, magical staff  ## pocket",
     "{3::${magical boy outfit=!black}${magical boy outfit2=!red}|2::${magical boy outfit=!dark brown}${magical boy outfit2=!red}|2::${magical boy outfit=!dark grey}${magical boy outfit2=!red}|2::${magical boy outfit=!burgundy}${magical boy outfit2=!red}|2::${magical boy outfit=!navy blue}${magical boy outfit2=!red}|2::${magical boy outfit=!black}${magical boy outfit2=!mustard yellow}|${magical boy outfit=!dark brown}${magical boy outfit2=!burgundy}|${magical boy outfit=!dark grey}${magical boy outfit2=!teal}|${magical boy outfit=!burgundy}${magical boy outfit2=!burgundy}|${magical boy outfit=!navy blue}${magical boy outfit2=!blue}|2::${magical boy outfit=!black}${magical boy outfit2=!teal}|${magical boy outfit=!dark brown}${magical boy outfit2=!teal}|${magical boy outfit=!dark grey}${magical boy outfit2=!mustard yellow}|${magical boy outfit=!burgundy}${magical boy outfit2=!blue}|${magical boy outfit=!navy blue}${magical boy outfit2=!burgundy}|2::${magical boy outfit=!black}${magical boy outfit2=!lavender}}magical boy, ${magical boy outfit} and ${magical boy outfit2} outfit, long coat, gloves, boots, magical sword  ## pocket",
@@ -12803,7 +12731,6 @@
   {
    "name": "other indoor locations",
    "lines": [
-    "#! school excludes nsfw",
     "art studio",
     "automotive workshop",
     "ballroom",
@@ -12846,7 +12773,6 @@
   {
    "name": "other outdoors",
    "lines": [
-    "#! school excludes nsfw",
     "amusement park",
     "athletic track",
     "building site scaffolding",
@@ -13018,7 +12944,6 @@
   {
    "name": "outfit scene pairings",
    "lines": [
-    "#! school excludes nsfw",
     "__american football outfits__, American football field  ## at, at-sports, place, place-outdoor",
     "__ao dai outfit scene pairings__",
     "__artist outfit scene pairings__",
@@ -14244,7 +14169,6 @@
   {
    "name": "public indoor locations",
    "lines": [
-    "#! school excludes nsfw",
     "aquarium",
     "art gallery",
     "ballroom",
@@ -14406,7 +14330,6 @@
    "name": "reading scenes",
    "lines": [
     "## place",
-    "#! school excludes nsfw",
     "bedroom  ## at, at-bedroom, place, place-indoor",
     "bookstore  ## at, at-library, place, place-indoor",
     "cafe  ## at, at-cafe, place, place-indoor",
@@ -15006,7 +14929,6 @@
    "name": "school uniform",
    "lines": [
     "## school",
-    "#! school excludes nsfw",
     "__solo__, __school uniforms__, __school uniform scenes__, __setting activities__, {?!busy:: __pose accents__||}, __expressions__, {?!holding:: __classroom teaching props__|}  ## look"
    ]
   },
@@ -15014,7 +14936,6 @@
    "name": "school uniform scenes",
    "lines": [
     "## school",
-    "#! school excludes nsfw",
     "classroom  ## place, place-indoor, at, at-school",
     "school grounds  ## place, place-outdoor, at, at-school",
     "school hallway  ## place, place-indoor, at, at-school",
@@ -15026,7 +14947,6 @@
    "name": "school uniforms",
    "lines": [
     "## school",
-    "#! school excludes nsfw",
     "black jacket, hoodie under blazer, white shirt, black pants, sneakers, school uniform  ## pocket",
     "black jacket, white shirt, red necktie, grey pants, black loafers, school uniform  ## neckwear, pocket, necktie",
     "blazer, white shirt, bow tie, plaid pants, loafers, school crest, school uniform  ## neckwear, pocket, necktie",
@@ -15398,7 +15318,6 @@
    "name": "shirtless outfits",
    "lines": [
     "## dressed",
-    "#! school excludes nsfw",
     "${shirtless pants=!{3::black|dark brown|dark grey|navy blue|dark green}}shirtless, open leather jacket, bare chest, {8::${shirtless pants}|${shirtless pants} __bottoms pattern__} pants, boots  ## risque, pocket",
     "${shirtless jeans=!{3::black|dark grey|navy blue|dark brown|dark green}}shirtless, bare chest, abs, ${shirtless jeans} jeans, belt  ## risque, pocket",
     "${shirtless pants=!{3::black|dark green|burgundy|dark brown|dark grey}}shirtless, bare chest, harness, {8::${shirtless pants}|${shirtless pants} __bottoms pattern__} pants  ## risque, pocket",
@@ -16648,7 +16567,6 @@
   {
    "name": "swimwear",
    "lines": [
-    "#! school excludes nsfw",
     "swimming trunks, long shorts  ## beach, pocket",
     "swimming trunks, sunglasses  ## beach, glasses",
     "swimming trunks, tropical print  ## beach",
@@ -16730,7 +16648,6 @@
   {
    "name": "teacher activities",
    "lines": [
-    "#! school excludes nsfw",
     "conducting a science demonstration",
     "grading papers",
     "preparing lesson plans",
@@ -16751,7 +16668,6 @@
    "name": "teacher outfit scenes",
    "lines": [
     "## school",
-    "#! school excludes nsfw",
     "classroom, teacher's desk  ## place, place-indoor, at, at-school",
     "front of classroom, chalkboard  ## place, place-indoor, at, at-school",
     "front of classroom, whiteboard  ## place, place-indoor, at, at-school",
@@ -16787,7 +16703,6 @@
   {
    "name": "teacher props",
    "lines": [
-    "#! school excludes nsfw",
     "__classroom teaching props__  ## school",
     "__reading props__",
     "__work and office props__",
@@ -16888,7 +16803,6 @@
   {
    "name": "themed outfit scene",
    "lines": [
-    "#! school excludes nsfw",
     "__american football__",
     "__ao dai__",
     "__archery__",
@@ -17415,7 +17329,6 @@
   {
    "name": "uniform activities",
    "lines": [
-    "#! school excludes nsfw",
     "__medical activities__",
     "__retail worker activities__",
     "__military activities__",
@@ -17434,7 +17347,6 @@
   {
    "name": "uniform outfit scene pairings",
    "lines": [
-    "#! school excludes nsfw",
     "__business uniforms__, __business uniform scenes__",
     "__butler outfits__, __butler outfit scenes__",
     "__cheerleader outfits__, __cheerleader outfit scenes__",
@@ -17462,7 +17374,6 @@
    "name": "uniform outfit scenes",
    "lines": [
     "## place",
-    "#! school excludes nsfw",
     "__business uniform scenes__",
     "__general uniform scenes__",
     "__medical outfit scenes__",
@@ -17495,7 +17406,6 @@
    "name": "uniforms",
    "lines": [
     "## dressed",
-    "#! school excludes nsfw",
     "__business uniforms__",
     "__butler outfits__",
     "__cheerleader outfits__",
@@ -17985,7 +17895,6 @@
    "name": "work and study scenes",
    "lines": [
     "## place",
-    "#! school excludes nsfw",
     "classroom  ## school, at, at-school, place, place-indoor",
     "home office  ## at, at-office, place, place-indoor",
     "lecture hall  ## at, at-school, place, place-indoor",
