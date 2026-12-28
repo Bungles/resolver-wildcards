@@ -1,3 +1,10 @@
+Bungles Wildcards v14.2 (28 Dec 2026), from v14.0
+
+Female and unisex SFW sets
+- clothing actions-bottoms: one option removed that didn't belong in an SFW set.
+
+Male SFW set unchanged (v14.0).
+
 Bungles Wildcards v14.0 (28 Dec 2026), from v13.0
 
 Female SFW set

@@ -1,7 +1,7 @@
 {
  "app": "Resolver",
  "type": "wildcards",
- "name": "Bungles Wildcards v14.0 (female-sfw)",
+ "name": "Bungles Wildcards v14.2 (female-sfw)",
  "version": "1",
  "exportedAt": "2026-12-28T00:00:00.000Z",
  "wildcards": [
@@ -6333,7 +6333,6 @@
     "?dress:: dress lift",
     "?pants:: pants down",
     "?shorts:: shorts aside",
-    "?panties & !one-piece & !leotard:: panties aside",
     "?bodysuit:: bodysuit aside",
     "?leotard:: leotard aside",
     "?one-piece:: torn clothes"
