@@ -1,3 +1,10 @@
+Bungles Wildcards v14.3 (28 Dec 2026), from v14.2
+
+All three SFW sets
+- Dizzy spiral eyes (@ @) in defeat expressions, defeat poses and expressions, eye expressions and random expression: guarded and labelled like other eye looks, so they don't appear under a blindfold or over an eye look already set.
+- crying expressions and defeat expressions: the versions for an eye look already set no longer add crying.
+- sexy expressions and sexy poses and expressions (female and unisex): the versions for a covered mouth no longer add a smile.
+
 Bungles Wildcards v14.2 (28 Dec 2026), from v14.0
 
 Female and unisex SFW sets

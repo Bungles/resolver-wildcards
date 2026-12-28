@@ -1,7 +1,7 @@
 {
  "app": "Resolver",
  "type": "wildcards",
- "name": "Bungles Wildcards v14.0 (male-sfw)",
+ "name": "Bungles Wildcards v14.3 (male-sfw)",
  "version": "13.0",
  "appVersion": "7.9",
  "exportedAt": "2026-12-19T07:00:00.000Z",
@@ -6671,7 +6671,7 @@
     "?mouth-hidden & !face-hidden & !eyes-hidden & !eye-state:: crying, >_<, tears  ## blush, eye-state",
     "?eye-state & !face-hidden & !mouth-hidden & !mouth-state:: wavy mouth  ## blush, mouth-state",
     "?eye-state & !face-hidden & !mouth-hidden & !mouth-state:: open mouth  ## blush, mouth-state",
-    "?eye-state & !eyes-hidden & !face-hidden & !mouth-hidden & !mouth-state:: crying with eyes open, frown  ## blush, eye-state, mouth-state",
+    "?eye-state & !eyes-hidden & !face-hidden & !mouth-hidden & !mouth-state:: sobbing, frown  ## blush, mouth-state",
     "?eye-state & !face-hidden & !mouth-hidden & !mouth-state:: sad, biting own lip  ## blush, mouth-state",
     "0.1::?face-hidden|mouth-hidden|eyes-hidden:: {|}"
    ]
@@ -7579,7 +7579,7 @@
     "?!eyes-hidden & !face-hidden & !eye-state:: sleepy, half-closed eyes  ## blush, eye-state",
     "?!eyes-hidden & !face-hidden & !eye-state:: sparkling eyes  ## blush, eye-state",
     "?!eyes-hidden & !face-hidden & !eye-state:: sparkling eyes, wide-eyed  ## blush, eye-state",
-    "?!face-hidden:: @ @  ## blush",
+    "?!face-hidden & !eyes-hidden & !eye-state:: @ @  ## blush, eye-state",
     "?!eyes-hidden & !face-hidden & !eye-state:: squinting  ## blush, eye-state",
     "0.2::?!eyes-hidden & !face-hidden & !eye-state:: star-shaped pupils  ## blush, eye-state",
     "?!eyes-hidden & !face-hidden & !eye-state:: narrowed eyes, suspicious  ## blush, eye-state",
@@ -14297,7 +14297,7 @@
     "?!eyes-hidden & !mouth-hidden & !face-hidden & !gaze & !mouth-state & !eyes-closed:: sideways glance, smirk  ## blush, mouth-state, gaze",
     "?!eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: sleepy, half-closed eyes, slightly open mouth  ## blush, eye-state, mouth-state",
     "?!eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: sparkling eyes, wide smile  ## blush, eye-state, mouth-state",
-    "?!face-hidden:: @ @, gaping  ## blush",
+    "?!face-hidden & !eyes-hidden & !eye-state:: @ @, gaping  ## blush, eye-state",
     "?!eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: teary eyes, wavy mouth  ## blush, eye-state, mouth-state",
     "?!eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: wide-eyed, gasp  ## blush, eye-state, mouth-state",
     "?!eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: wide-eyed, open mouth  ## blush, eye-state, mouth-state",
