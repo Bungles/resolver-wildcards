@@ -1,16 +1,25 @@
-Bungles Wildcards v12.5 (30 Nov 2026), from v12.4
+Bungles Wildcards v14.0 (28 Dec 2026), from v13.0
 
-Pockets
-- Clothes and outfits with pockets are labelled "pocket" (677 female, 856 male): jeans, trousers, cargo and work pants, most shorts, jackets, coats, blazers, hoodies, cardigans, suits, overalls, coveralls, uniforms with those.
-- Not counted: leggings, tights, yoga, swim, sports and dance shorts, cropped jackets and hoodies, bodysuits and other suits without pockets, chef jackets, shirt breast pockets, "no pants".
-- "Hand in pocket" / "hands in pockets" (13 female, 8 male poses and gestures) only when the outfit has pockets.
-- Typing a garment with pockets (jeans, pants, shorts, jacket, coat, hoodie, blazer, suit...) counts too (prompt labels).
+Female SFW set
+- Expressions: smug expressions gets 10 new whole looks in database tags; labels and conditions rebuilt from each option's own tags, with eyes-only and mouth-only versions so a mask, blindfold or typed face still gets a look. The same rebuild for angry, bored, confident, confused, cute, embarrassed, flustered, painful, scared, serious and surprised expressions.
+- Labels corrected in more than 100 wildcards: an option is labelled eye-state, mouth-state, gaze or eyes-closed only when it has a tag for it, and its condition guards only what it shows. "smug" counts as a whole-face tag.
+- Typed school wear and places (school uniform, serafuku, gakuran, randoseru, school bag, classroom, school desk or chair) count as school (prompt labels).
+- Duplicate options merged into one with their combined weight (same odds as before).
+- cheering poses rebuilt in database tags; labels nothing reads removed.
+- Options with torn pantyhose or torn leggings give those labels, and typing them counts too (prompt labels).
+- Warcraft wildcards unchanged.
 
-Duplicates
-- Character activities: one option per activity (488 -> 257). Its "with props" and "without props" copies are one option with the props optional, the copies with and without the school label are one (labelled school), and an activity in two places picks one of them.
-- The same in every list: an option and the same option with a props list added are one option with the props optional (mostly the act lists); the same option twice (any case or order) is kept once: defeat poses and expressions (9), defeat expressions, smug expressions, christmas activities.
+Male SFW set
+- 42 expression wildcards rebuilt from the fixed female ones: labels and conditions from each option's own tags, eyes-only and mouth-only versions, more whole looks (smug 14 -> 43 options, sad 14 -> 33, angry 11 -> 30 ...). The male set's face-hidden label replaces covered face. Feminine-coded looks are left out (:3, heart-shaped pupils, seductive smile, naughty face, kiss, blowing kiss, puckered lips, pout, licking lips, tongue out, drooling).
+- fearful expressions: rebuilt from the female scared expressions (32 options, was 9 single words).
+- The 10 male-only expression wildcards (ballet dancer, changshan, incubus, lederhosen, magical boy, merman, monk, priest, samurai, wizard) rebuilt in database tags with labels and conditions from their own tags ("gentle smile" and "confident smile" aren't tags; samurai expressions had no conditions at all).
+- prompt labels: typed full face masks, gas masks and faceless give face-hidden (they gave only the female label covered face, so male expressions still added a smile under a mask).
+- viewpoints: from behind / facing away sets face-hidden.
+- composition gaze: the female covered face guard is now face-hidden.
+- 3 duplicate options merged (bangs, military activities, postal worker activities).
 
-Acts are only acts
-- The act lists (act baking, act flying over the city...) each carried an outfit (__cooking outfits__, __heroine outfits__, school uniforms, "soccer uniform"...). They're gone, so an act goes with whatever outfit the prompt or look gives (no more second outfit). Places and props stay.
-- "act studying" loses its school label with the school uniform (school places still carry it).
-- "act posing in a branded uniform" removed (it brought a uniform into the general activities hub); in the retail cosplay set, whose outfits are the branded uniforms, it is now "posing behind the counter".
+Unisex SFW set
+- Rebuilt from the new female and male sets.
+
+Sets: female SFW 1,800, male SFW 1,594, unisex SFW 2,085.
+Checked with the app's CHECK (8.3): nothing broken in any set. Every wildcard resolved 60 times with the app's engine: no leftover syntax, missing names or loops. With 1boy or 1girl and a gas mask, expressions add no face tags.
