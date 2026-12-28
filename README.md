@@ -1,3 +1,8 @@
+Bungles Wildcards v14.6 (28 Dec 2026), from v14.4
+
+All three SFW sets
+- prompt labels: new labels high-neck (turtleneck, high collar, mock neck...), long-sleeves, strapless (strapless clothes, tube top, bandeau) and torn-clothes, read from typed and picked tags, for wildcards that need to know a garment's neckline, sleeves or straps.
+
 Bungles Wildcards v14.4 (28 Dec 2026), from v14.3
 
 All three SFW sets

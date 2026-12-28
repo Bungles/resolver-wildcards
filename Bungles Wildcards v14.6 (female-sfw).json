@@ -1,7 +1,7 @@
 {
  "app": "Resolver",
  "type": "wildcards",
- "name": "Bungles Wildcards v14.4 (female-sfw)",
+ "name": "Bungles Wildcards v14.6 (female-sfw)",
  "version": "1",
  "exportedAt": "2026-12-28T00:00:00.000Z",
  "wildcards": [
@@ -18320,7 +18320,11 @@
     "1boy, 2boys, 3boys, multiple boys, male, man, men, boy, boys, male focus ## male",
     "school uniform, serafuku, gakuran, school swimsuit, kindergarten uniform, randoseru, school bag, classroom, school desk, school chair  ## school",
     "torn pantyhose, torn legwear  ## torn pantyhose",
-    "torn leggings  ## torn leggings"
+    "torn leggings  ## torn leggings",
+    "turtleneck, high collar, mock neck, high neck, high-necked, turtleneck leotard, turtleneck bodysuit, turtleneck dress, turtleneck sweater  ## high-neck",
+    "long sleeves, long-sleeved, juliet sleeves  ## long-sleeves",
+    "strapless, strapless dress, strapless leotard, strapless swimsuit, strapless top, tube top, bandeau  ## strapless",
+    "torn clothes, torn leotard, torn bodysuit, torn swimsuit, torn dress, torn shirt, torn sweater  ## torn-clothes"
    ]
   },
   {

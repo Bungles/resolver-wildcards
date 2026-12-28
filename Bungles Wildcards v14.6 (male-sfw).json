@@ -1,7 +1,7 @@
 {
  "app": "Resolver",
  "type": "wildcards",
- "name": "Bungles Wildcards v14.4 (male-sfw)",
+ "name": "Bungles Wildcards v14.6 (male-sfw)",
  "version": "13.0",
  "appVersion": "7.9",
  "exportedAt": "2026-12-19T07:00:00.000Z",
@@ -14157,7 +14157,11 @@
     "snow, snowing, winter  ## cold, winter",
     "kimono, yukata, furisode, short kimono  ## kimono",
     "1girl, 2girls, 3girls, multiple girls, female, woman, women, girl, girls, female focus ## female",
-    "1boy, 2boys, 3boys, multiple boys, male, man, men, boy, boys, male focus ## male"
+    "1boy, 2boys, 3boys, multiple boys, male, man, men, boy, boys, male focus ## male",
+    "turtleneck, high collar, mock neck, high neck, high-necked, turtleneck leotard, turtleneck bodysuit, turtleneck dress, turtleneck sweater  ## high-neck",
+    "long sleeves, long-sleeved, juliet sleeves  ## long-sleeves",
+    "strapless, strapless dress, strapless leotard, strapless swimsuit, strapless top, tube top, bandeau  ## strapless",
+    "torn clothes, torn leotard, torn bodysuit, torn swimsuit, torn dress, torn shirt, torn sweater  ## torn-clothes"
    ]
   },
   {
