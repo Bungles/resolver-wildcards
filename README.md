@@ -1,3 +1,9 @@
+Bungles Wildcards v14.4 (28 Dec 2026), from v14.3
+
+All three SFW sets
+- random expression removed (nothing called it). The looks the mood wildcards didn't have yet moved into them: cross-eyed and dizzy @ @ (confused), sleepy (bored), sparkling eyes (happy), heart-shaped pupils (sexy, female and unisex), teary eyes (sad), sideways glance (smug).
+- expressions now also picks confident and cute expressions (female and unisex; women only in unisex), and in the male set ecstatic expressions and a new shy expressions (embarrassed, embarrassed shy, flustered shy, subtle shy).
+
 Bungles Wildcards v14.3 (28 Dec 2026), from v14.2
 
 All three SFW sets

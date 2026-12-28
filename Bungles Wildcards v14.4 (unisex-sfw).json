@@ -1,7 +1,7 @@
 {
  "app": "Resolver",
  "type": "wildcards",
- "name": "Bungles Wildcards v14.3 (unisex-sfw)",
+ "name": "Bungles Wildcards v14.4 (unisex-sfw)",
  "version": "1",
  "exportedAt": "2026-12-28T00:00:00.000Z",
  "wildcards": [
@@ -4645,7 +4645,8 @@
     "0.5::?!eye-state & !eyes-hidden & !covered face:: apathetic, half-closed eyes  ## blush, eye-state",
     "0.5::?!mouth-state & !mouth-hidden & !covered face:: apathetic, closed mouth  ## blush, mouth-state",
     "0.5::?!mouth-state & !mouth-hidden & !covered face:: expressionless  ## blush, mouth-state",
-    "0.1::?covered face|eye-state|mouth-state|(mouth-hidden & eyes-hidden):: {|}"
+    "0.1::?covered face|eye-state|mouth-state|(mouth-hidden & eyes-hidden):: {|}",
+    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: sleepy, half-closed eyes, slightly open mouth  ## blush, eye-state, mouth-state"
    ]
   },
   {
@@ -8726,7 +8727,11 @@
     "?male & eye-state & !face-hidden & !mouth-hidden & !mouth-state:: confused, parted lips  ## blush, mouth-state",
     "0.5::?male & !eye-state & !eyes-hidden & !face-hidden:: confused, @_@  ## blush, eye-state",
     "0.5::?male & !mouth-state & !mouth-hidden & !face-hidden:: confused, open mouth  ## blush, mouth-state",
-    "0.1::?male & (face-hidden|mouth-hidden|eyes-hidden):: {|}"
+    "0.1::?male & (face-hidden|mouth-hidden|eyes-hidden):: {|}",
+    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: cross-eyed, open mouth  ## blush, eye-state, mouth-state",
+    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: cross-eyed, open mouth  ## blush, eye-state, mouth-state",
+    "?!male & !covered face & !eyes-hidden & !eye-state:: @ @, gaping  ## blush, eye-state",
+    "?male & !face-hidden & !eyes-hidden & !eye-state:: @ @, gaping  ## blush, eye-state"
    ]
   },
   {
@@ -12527,6 +12532,8 @@
     "__surprised expressions__",
     "0.1::?!male & (covered face|mouth-hidden|eyes-hidden):: {|}",
     "0.15::?male:: __fearful expressions__  ## negative",
+    "?!male:: __confident expressions__",
+    "?!male:: __cute expressions__",
     "0.1::?male & (face-hidden|mouth-hidden|eyes-hidden):: {|}"
    ]
   },
@@ -15674,7 +15681,9 @@
     "?male & eye-state & !face-hidden & !mouth-hidden & !mouth-state:: happy, light smile  ## blush, mouth-state",
     "?male & eye-state & !face-hidden & !mouth-hidden & !mouth-state:: happy, smile  ## blush, mouth-state",
     "?male & eye-state & !face-hidden & !mouth-hidden & !mouth-state:: happy, laughing, open mouth  ## blush, mouth-state",
-    "0.1::?male & (face-hidden|mouth-hidden|eyes-hidden):: {|}"
+    "0.1::?male & (face-hidden|mouth-hidden|eyes-hidden):: {|}",
+    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: sparkling eyes, wide smile  ## blush, eye-state, mouth-state",
+    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: sparkling eyes, wide smile  ## blush, eye-state, mouth-state"
    ]
   },
   {
@@ -23196,59 +23205,6 @@
    ]
   },
   {
-   "name": "random expression",
-   "lines": [
-    "?!male & !mouth-hidden & !covered face & !mouth-state:: angry, clenched teeth  ## blush, mouth-state",
-    "?!male & !mouth-hidden & !covered face & !mouth-state:: blush, shy smile  ## blush, mouth-state",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: closed eyes, laughing  ## blush, eye-state, mouth-state, eyes-closed",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: closed eyes, smile  ## blush, eye-state, mouth-state, eyes-closed",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !mouth-state:: confused, raised eyebrows, parted lips  ## blush, mouth-state",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: cross-eyed, open mouth  ## blush, eye-state, mouth-state",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: determined, narrowed eyes, closed mouth  ## blush, eye-state, mouth-state",
-    "?!male & !eyes-hidden & !covered face & !mouth-hidden & !eye-state & !mouth-state:: half-closed eyes, smirk  ## blush, eye-state, mouth-state",
-    "0.2::?!male & !eyes-hidden & !mouth-hidden & !covered face & !mouth-state & !eye-state:: heart-shaped pupils, parted lips  ## blush, eye-state, mouth-state",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !gaze & !mouth-state & !eyes-closed:: looking away, pout  ## blush, mouth-state, gaze",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !gaze & !mouth-state & !eyes-closed:: looking down, frown  ## blush, mouth-state, gaze",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: narrowed eyes, frown  ## blush, eye-state, mouth-state",
-    "?!male & !mouth-hidden & !covered face & !mouth-state:: smile  ## blush, mouth-state",
-    "?!male & !eyes-hidden & !covered face & !eye-state:: rolling eyes, annoyed  ## blush, eye-state",
-    "?!male & !mouth-hidden & !covered face & !mouth-state:: sad, frown  ## blush, mouth-state",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: scared, wide-eyed, open mouth  ## blush, eye-state, mouth-state",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !gaze & !mouth-state & !eyes-closed:: sideways glance, smirk  ## blush, mouth-state, gaze",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: sleepy, half-closed eyes, slightly open mouth  ## blush, eye-state, mouth-state",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: sparkling eyes, wide smile  ## blush, eye-state, mouth-state",
-    "?!male & !covered face & !eyes-hidden & !eye-state:: @ @, gaping  ## blush, eye-state",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: teary eyes, wavy mouth  ## blush, eye-state, mouth-state",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: wide-eyed, gasp  ## blush, eye-state, mouth-state",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: wide-eyed, open mouth  ## blush, eye-state, mouth-state",
-    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: wink, grin  ## blush, eye-state, mouth-state",
-    "0.1::?!male & (covered face|mouth-hidden|eyes-hidden):: {|}",
-    "?male & !mouth-hidden & !face-hidden & !mouth-state:: angry, clenched teeth  ## blush, mouth-state",
-    "?male & !mouth-hidden & !face-hidden & !mouth-state:: blush, shy smile  ## blush, mouth-state",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: closed eyes, laughing  ## blush, eye-state, mouth-state, eyes-closed",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: closed eyes, smile  ## blush, eye-state, mouth-state, eyes-closed",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !mouth-state:: confused, raised eyebrows, parted lips  ## blush, mouth-state",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: cross-eyed, open mouth  ## blush, eye-state, mouth-state",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: determined, narrowed eyes, closed mouth  ## blush, eye-state, mouth-state",
-    "?male & !eyes-hidden & !face-hidden & !mouth-hidden & !eye-state & !mouth-state:: half-closed eyes, smirk  ## blush, eye-state, mouth-state",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !gaze & !mouth-state & !eyes-closed:: looking down, frown  ## blush, mouth-state, gaze",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: narrowed eyes, frown  ## blush, eye-state, mouth-state",
-    "?male & !mouth-hidden & !face-hidden & !mouth-state:: smile  ## blush, mouth-state",
-    "?male & !eyes-hidden & !face-hidden & !eye-state:: rolling eyes, annoyed  ## blush, eye-state",
-    "?male & !mouth-hidden & !face-hidden & !mouth-state:: sad, frown  ## blush, mouth-state",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: scared, wide-eyed, open mouth  ## blush, eye-state, mouth-state",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !gaze & !mouth-state & !eyes-closed:: sideways glance, smirk  ## blush, mouth-state, gaze",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: sleepy, half-closed eyes, slightly open mouth  ## blush, eye-state, mouth-state",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: sparkling eyes, wide smile  ## blush, eye-state, mouth-state",
-    "?male & !face-hidden & !eyes-hidden & !eye-state:: @ @, gaping  ## blush, eye-state",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: teary eyes, wavy mouth  ## blush, eye-state, mouth-state",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: wide-eyed, gasp  ## blush, eye-state, mouth-state",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: wide-eyed, open mouth  ## blush, eye-state, mouth-state",
-    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: wink, grin  ## blush, eye-state, mouth-state",
-    "0.1::?male & (face-hidden|mouth-hidden|eyes-hidden):: {|}"
-   ]
-  },
-  {
    "name": "random outfit",
    "lines": [
     "#! last",
@@ -24135,7 +24091,9 @@
     "?male & eye-state & !face-hidden & !mouth-hidden & !mouth-state:: sad, biting own lip  ## blush, mouth-state",
     "?male & eye-state & !face-hidden & !mouth-hidden & !mouth-state:: sad smile, closed mouth  ## blush, mouth-state",
     "?male & eye-state & !face-hidden & !mouth-hidden & !mouth-state:: wavy mouth  ## blush, mouth-state",
-    "?male & eye-state & !face-hidden & !mouth-hidden & !mouth-state:: biting own lip  ## blush, mouth-state"
+    "?male & eye-state & !face-hidden & !mouth-hidden & !mouth-state:: biting own lip  ## blush, mouth-state",
+    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !eye-state & !mouth-state:: teary eyes, wavy mouth  ## blush, eye-state, mouth-state",
+    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !eye-state & !mouth-state:: teary eyes, wavy mouth  ## blush, eye-state, mouth-state"
    ]
   },
   {
@@ -25153,7 +25111,8 @@
     "?eye-state & !covered face & !mouth-hidden & !mouth-state:: shy, light smile  ## blush, mouth-state",
     "?eye-state & !covered face & !mouth-hidden & !mouth-state:: parted lips  ## blush, mouth-state",
     "?eye-state & !covered face & !mouth-hidden & !mouth-state:: smirk  ## blush, mouth-state",
-    "?eye-state & !covered face & !mouth-hidden & !mouth-state:: biting own lip  ## blush, mouth-state"
+    "?eye-state & !covered face & !mouth-hidden & !mouth-state:: biting own lip  ## blush, mouth-state",
+    "0.2::?!male & !eyes-hidden & !mouth-hidden & !covered face & !mouth-state & !eye-state:: heart-shaped pupils, parted lips  ## blush, eye-state, mouth-state"
    ]
   },
   {
@@ -25990,7 +25949,9 @@
     "0.5::?male & !eye-state & !gaze & !eyes-closed & !eyes-hidden & !face-hidden:: smug, half-closed eyes, looking to the side  ## blush, eye-state, gaze",
     "0.5::?male & !eye-state & !eyes-hidden & !face-hidden:: doyagao, closed eyes  ## blush, eye-state, eyes-closed",
     "0.5::?male & !mouth-state & !mouth-hidden & !face-hidden:: doyagao, smirk  ## blush, mouth-state",
-    "0.1::?male & (face-hidden|eye-state|mouth-state|(mouth-hidden & eyes-hidden)):: {|}"
+    "0.1::?male & (face-hidden|eye-state|mouth-state|(mouth-hidden & eyes-hidden)):: {|}",
+    "?!male & !eyes-hidden & !mouth-hidden & !covered face & !gaze & !mouth-state & !eyes-closed:: sideways glance, smirk  ## blush, mouth-state, gaze",
+    "?male & !eyes-hidden & !mouth-hidden & !face-hidden & !gaze & !mouth-state & !eyes-closed:: sideways glance, smirk  ## blush, mouth-state, gaze"
    ]
   },
   {
