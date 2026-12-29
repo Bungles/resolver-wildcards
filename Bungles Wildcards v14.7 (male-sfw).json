@@ -1,10 +1,10 @@
 {
  "app": "Resolver",
  "type": "wildcards",
- "name": "Bungles Wildcards v14.6 (male-sfw)",
+ "name": "Bungles Wildcards v14.7 (male-sfw)",
  "version": "13.0",
  "appVersion": "7.9",
- "exportedAt": "2026-12-19T07:00:00.000Z",
+ "exportedAt": "2026-12-29T00:00:00.000Z",
  "wildcards": [
   {
    "name": "abstract background",

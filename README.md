@@ -1,3 +1,12 @@
+Bungles Wildcards v14.7 (29 Dec 2026), from v14.6
+
+Female and unisex SFW sets
+- defeat poses and defeat poses and expressions: poses that hide the face (covering face, head in hands, faceplant, face down) mark the face as covered, so expressions added alongside them are left out; in defeat poses and expressions they keep only what still shows (tears, sobbing, trembling, sweat, begging). Where covering the face was optional, half the time the face is covered and half the time the expressions show as before.
+- Faceplant while sitting only with seiza, wariza or leaning forward.
+- Standing: 11 new defeat poses (against a wall, leaning on something, bent over with hands on knees or holding the stomach, knock-kneed or pigeon-toed and trembling, hand on chest, holding an arm, hand on the wall, self hug, wiping tears), each with its expressions in defeat poses and expressions.
+
+Male SFW set unchanged apart from the version.
+
 Bungles Wildcards v14.6 (28 Dec 2026), from v14.4
 
 All three SFW sets
